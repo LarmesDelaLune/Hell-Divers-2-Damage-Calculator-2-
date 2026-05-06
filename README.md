@@ -1,6 +1,6 @@
 # Hell-Divers-2-Damage-Calculator
 
-# 伤害计算器 (Damage Calculator)
+# 绝地潜兵2伤害计算器 (Damage Calculator)
 
 一个基于 Python tkinter 的轻量级护甲穿透伤害计算工具，适用于Hell Divers 2 
 ## ✨ 功能
