@@ -36,6 +36,7 @@ else:
 ## 🚀 运行方式
 
 ### ✅ 有 Python 环境
+直接运行release中的py脚本即可
 
-```bash
-python damage_calculator.py
+### ✅ 无 Python 环境
+下载release中的exe程序，双击运行
