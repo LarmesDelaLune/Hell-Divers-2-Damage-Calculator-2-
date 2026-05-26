@@ -1,4 +1,4 @@
-# Hell-Divers-2-Damage-Calculator
+# Hell Divers 2 Damage Calculator
 
 # 绝地潜兵2伤害计算器 (Damage Calculator)
 
